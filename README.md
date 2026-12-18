@@ -51,7 +51,7 @@ De toestemming van het Engelse team is gevraagd ([issue 98](https://github.com/o
 
 ## Voorwaarden
 
-Gratis fanproject, niet te koop, geen donaties. De Vlaamse tekst mag vrij hergebruikt worden (CC0); de hack, hg-engine en het officiële materiaal houden hun eigen voorwaarden. Niet verbonden aan of goedgekeurd door Nintendo, Creatures Inc., GAME FREAK inc. of The Pokémon Company.
+Gratis fanproject, niet te koop, geen donaties. De hack, hg-engine en het officiële materiaal houden hun eigen voorwaarden. Niet verbonden aan of goedgekeurd door Nintendo, Creatures Inc., GAME FREAK inc. of The Pokémon Company.
 
 ---
 
