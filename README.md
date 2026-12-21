@@ -24,7 +24,7 @@ Vlaamse fanvertaling van de romhack **Origin HeartGold 4.0.3-RC8**. Gratis, **al
 | --- | --- | --- | --- |
 | Invoer: Engelse Origin HeartGold 4.0.3-RC8 | 278.789.824 bytes | `BD59369C` | `a54a647599d59ed0060dfc4375c289d6e041318a` |
 | Patch v1.0.4 | 10.356.199 bytes | | `3b59617cf8f235fc9aa0646c4db9ac67eb305c85` |
-| Resultaat | 279.359.680 bytes | | `ca0f1246b1c8cb9eaf18cdf13018da705ae90d35` |
+| Resultaat | 279.357.120 bytes | | `ca0f1246b1c8cb9eaf18cdf13018da705ae90d35` |
 
 Klopt de controlesom van uw invoerbestand niet, dan werkt de patch niet. Vraag hier niet naar ROM's; die worden nooit gedeeld of gelinkt.
 
